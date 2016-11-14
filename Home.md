@@ -3,12 +3,12 @@ Extension of PyKeylogger, an open-source Python key-logger. Intended for all kin
 
 
 
-## Authors
+## Authors:
 - Roxana Anabel Lafuente
 
 
 
-## Contributors
+## Contributors:
 - Miguel Lemos
 
 
