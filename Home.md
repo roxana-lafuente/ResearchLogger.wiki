@@ -3,24 +3,24 @@ Extension of PyKeylogger, an open-source Python key-logger. Intended for all kin
 
 
 
-## Authors:
+## Authors
 - Roxana Anabel Lafuente
 
 
 
-## Contributors:
+## Contributors
 - Miguel Lemos
 
 
 
-## Features:
+## Features
 - Portable
 - Generates a log with mouse and keyboard activity.
 - Takes fixed timed screen-shots.
 - Takes small pictures of the area around click strokes.
 
 
-## Dependencies:
+## Dependencies
 
 ### Linux
 - validate [sudo pip install validate]
@@ -29,9 +29,9 @@ Extension of PyKeylogger, an open-source Python key-logger. Intended for all kin
 - gtk [sudo apt-get install python-gtk2]
 
 
-## How to use:
+## How to use
 
-### Without GUI:
+### Without GUI
 - To start the key-logger:
 ````
 python ResearchLogger.py
@@ -42,7 +42,7 @@ CTRL left + CTRL right + F12
 ````
 The default password is empty. Then go to "Actions" > "Quit"
 
-### With GUI:
+### With GUI
 - To start the GUI run:
 ````
 python ResearchLoggerInterface.py -d YOUR_CHOSEN_PATH
@@ -55,7 +55,7 @@ where __YOUR_CHOSEN_PATH__ is the directory where you would like to save the tar
 **Important**: Please note that you need to run the key-logger separately and that the GUI does not automatically start the key-logger.
 
 
-## Output:
+## Output
 ResearchLogger generates four folders:
 - **click_images**: Contains images of every "click" made during the logging session.
 - **detailed_log**: Contains a registry of every "keystroke" that occurred during the logging session.
@@ -67,6 +67,6 @@ When using the GUI, a file is generated with:
 - The final product that the subject was working on.
 
 
-## Supported platforms:
+## Supported platforms
 - Linux (Ubuntu / Debian).
 - Windows XP/7
